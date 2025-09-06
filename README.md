@@ -12,6 +12,8 @@
 - 다중 클라이언트 동시 접속 처리 (Non-Blocking I/O)
 - `CGI`(Common Gateway Interface)를 통한 동적 콘텐츠 제공 (Python 스크립트)
 
+![웹서버 실행화면](./assets/web_play.gif)
+
 ## 설정 파일 구조
 설정 파일은 다음과 같이 작성되며, `NGINX`의 설정 파일 구조를 따릅니다.
 
